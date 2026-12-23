@@ -1,0 +1,18 @@
+{
+ "format": "xlndr-app/v1",
+ "app": "chordbox",
+ "nom": "ChordBox",
+ "version": "0.1.0",
+ "adresse": "xlndr.github.io",
+ "origines": [
+  "https://xlndr.github.io"
+ ],
+ "accent": "#ff7a45",
+ "consentement": 1,
+ "local": true,
+ "legal": "modele",
+ "hebergeur": "github",
+ "micro": true,
+ "options": [],
+ "exceptions": []
+}
