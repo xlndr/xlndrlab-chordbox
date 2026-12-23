@@ -170,6 +170,7 @@ nav button.on{color:var(--accent)}
     <div class="card a4"><span>Diapason <b style="color:var(--muted);font-weight:600">La&nbsp;=</b></span>
       <div class="stepper"><button id="amin" aria-label="Diapason moins">−</button><b id="a4">440</b><button id="aplus" aria-label="Diapason plus">+</button></div></div>
   </section>
+<p class="xs-pied" style="text-align:center;font-size:.8rem;opacity:.7;margin:10px 0"><a href="legal.html" style="color:inherit">Mentions légales</a> · <button data-xs="choix" style="all:unset;cursor:pointer;text-decoration:underline">Mes choix</button></p>
 </main>
 
 <nav>
@@ -178,6 +179,13 @@ nav button.on{color:var(--accent)}
   <button data-tab="tuner"><svg viewBox="0 0 24 24"><path d="M2 12h3l2-6 3 12 3-9 2 5 2-2h5"/></svg>Accordeur</button>
 </nav>
 
+<!-- socle:scripts:debut -->
+<script src="kit/modules/xlndr-labo.js?v=af93bab4" data-app="chordbox" defer></script>
+<script src="kit/modules/xlndr-consent.js?v=265dfb94" data-app="chordbox" data-v="1" defer></script>
+<script src="kit/modules/xlndr-install.js?v=583f320a" data-app="chordbox" defer></script>
+<script src="kit/modules/xlndr-socle.js?v=12abb353" data-app="chordbox" data-nom="ChordBox" data-accent="#ff7a45" defer></script>
+<!-- socle:scripts:fin -->
+<script src="mesure.js" defer></script>
 <script>
 "use strict";
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
@@ -542,7 +550,7 @@ $('#acc').classList.toggle('on',S.acc);paintInst();
 $$('#sub button').forEach(b=>b.classList.toggle('on',+b.dataset.v===S.sub));
 $('#a4').textContent=S.a4;
 tab(['metro','drums','tuner'].includes(S.tab)?S.tab:'metro');
-if('serviceWorker' in navigator&&/^https?:/.test(location.protocol))navigator.serviceWorker.register('sw.js').catch(()=>{});
+
 window.__bb={yin};
 </script>
 </body>
