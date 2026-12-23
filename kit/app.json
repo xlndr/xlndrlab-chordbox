@@ -12,6 +12,7 @@
  "local": true,
  "legal": "modele",
  "hebergeur": "github",
+ "micro": true,
  "options": [],
  "exceptions": []
 }
