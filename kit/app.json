@@ -2,7 +2,7 @@
  "format": "xlndr-app/v1",
  "app": "chordbox",
  "nom": "ChordBox",
- "version": "0.1.1",
+ "version": "0.1.2",
  "adresse": "xlndr.github.io",
  "origines": [
   "https://xlndr.github.io"
@@ -13,6 +13,24 @@
  "legal": "modele",
  "hebergeur": "github",
  "micro": true,
- "options": [],
- "exceptions": []
+ "options": [
+  "nouveautes"
+ ],
+ "nouveautes": [
+  [
+   "2026-12-23",
+   "🆕",
+   "Ce panneau « Quoi de neuf ? » : retrouve ici les nouveautés de l'app."
+  ]
+ ],
+ "exceptions": [],
+ "lab": {
+  "url": "https://xlndr.github.io/xlndrlab-chordbox/",
+  "texte": "Métronome, rythmes et accordeur pour basse et guitare.",
+  "cat": [
+   "jeux"
+  ],
+  "util": "utile",
+  "icone": "img/chordbox.png"
+ }
 }
