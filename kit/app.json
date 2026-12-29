@@ -2,7 +2,7 @@
  "format": "xlndr-app/v1",
  "app": "chordbox",
  "nom": "ChordBox",
- "version": "0.1.2",
+ "version": "0.1.3",
  "adresse": "xlndr.github.io",
  "origines": [
   "https://xlndr.github.io"
@@ -14,9 +14,15 @@
  "hebergeur": "github",
  "micro": true,
  "options": [
-  "nouveautes"
+  "nouveautes",
+  "signalement"
  ],
  "nouveautes": [
+  [
+   "2026-12-28",
+   "📱",
+   "Un souci sur iPhone ? Le bouton « Ça marche pas sur mon iPhone » te mène à la page d'avis (rien n'est envoyé depuis l'app)."
+  ],
   [
    "2026-12-23",
    "🆕",
